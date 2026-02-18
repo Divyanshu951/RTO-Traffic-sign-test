@@ -10,7 +10,7 @@ import Footer from "./Footer";
 import Timer from "./Timer";
 import questions from "../data/data";
 import EachQuestionTimer from "./EachQuestionTimer";
-import Image from "./Image";
+// import Image from "./Image";
 
 const SEC_PER_QUESTION = 30;
 

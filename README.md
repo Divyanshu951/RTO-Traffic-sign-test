@@ -1,70 +1,127 @@
-# Getting Started with Create React App
+# 🚦 The Traffic Sign Quiz
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A simple and interactive React-based quiz application to test your knowledge of traffic signs.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 📌 Overview
 
-### `npm start`
+**The Traffic Sign Quiz** is a timed multiple-choice quiz built with React.
+Users answer traffic sign questions one at a time, earn points for correct answers, and see their progress in real-time.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## ✨ Features
 
-### `npm test`
+- 🧠 20 Multiple Choice Questions
+- ⏳ Countdown Timer for each question
+- 📊 Live Score Tracking
+- 📍 Question Progress Indicator (e.g., Question 11 / 20)
+- 🏁 Finish Screen with Final Score
+- 🔄 Next Button Navigation
+- 🖼️ Support for Question Images
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## 🖥️ Example Question Screen
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+```
+Question: 11 / 20
+Points: 1 / 20
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+WHAT DOES THIS SIGN MEAN?
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+- BARRIER AHEAD
+- DANGEROUS DIP
+- MEN AT WORK
+- MAJOR ROAD AHEAD
 
-### `npm run eject`
+Timer: 05:08
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+---
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## 🛠️ Tech Stack
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+- React (Functional Components)
+- useReducer for State Management
+- useEffect for Timer Logic
+- CSS for Styling
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+---
 
-## Learn More
+## 📁 Project Structure
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+```
+src/
+  components/
+    App.js
+    Question.js
+    Options.js
+    Timer.js
+    NextButton.js
+    FinishScreen.js
+    Progress.js
+    Loader.js
+    Error.js
+    ...
+  data.js
+  index.js
+  index.css
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+public/
+  images/
+  questions.json
+```
 
-### Code Splitting
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## 🧩 How It Works
 
-### Analyzing the Bundle Size
+1. The app loads question data.
+2. Each question displays:
+   - Question text
+   - Image (if available)
+   - Multiple answer options
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+3. A timer counts down per question.
+4. When time runs out:
+   - Automatically moves to the next question.
 
-### Making a Progressive Web App
+5. At the end:
+   - Final score is displayed.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+---
 
-### Advanced Configuration
+## 🚀 How to Run the Project
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+```bash
+npm install
+npm start
+```
 
-### Deployment
+App runs on:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+```
+http://localhost:3000
+```
 
-### `npm run build` fails to minify
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## 🎯 Future Improvements
+
+- Add difficulty levels
+- Add sound effects
+- Store high scores
+- Randomize questions per session
+- Add leaderboard
+
+---
+
+## 📜 License
+
+This project is for educational purposes.
+
+---
+
+Built with focus on clean state management and scalable structure.

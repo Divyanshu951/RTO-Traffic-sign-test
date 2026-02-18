@@ -130,7 +130,7 @@ export default function App() {
 
   return (
     <div className="app">
-      <Header />
+      <Header question={questions.at(index)} status={status} />
 
       <Main>
         {status === "ready" && (
@@ -164,7 +164,7 @@ export default function App() {
                 index={index}
               />
             </Footer>
-            <Image question={questions.at(index)} />
+            {/* <Image question={questions.at(index)} /> */}
           </>
         )}
         {status === "finished" && (

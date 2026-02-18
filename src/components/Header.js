@@ -1,7 +1,14 @@
-function Header() {
+function Header({ question, status }) {
   return (
     <header className="app-header">
-      <img src="favicon.png" alt="React logo" />
+      <img
+        src={
+          status === "ready" || status === "finished"
+            ? "favicon.png"
+            : `/img/${question.imageID}.png`
+        }
+        alt={question.question}
+      />
       <h1>The Traffic Sign Quiz</h1>
     </header>
   );
